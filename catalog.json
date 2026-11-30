@@ -95,6 +95,31 @@
       "validation": "Editorially reviewed; installer and MCP delivery tested. Downstream implementation outcomes depend on the consuming project."
     },
     {
+      "name": "mf-media-vox-motion-graphics",
+      "title": "Vox-style motion graphics",
+      "description": "Layer collage motion graphics around a talking-head speaker: cutout, depth layers, paper, particles, camera moves, sound effects and captions.",
+      "category": "media",
+      "tags": [
+        "video",
+        "motion graphics",
+        "collage",
+        "parallax",
+        "ffmpeg",
+        "sound effects",
+        "captions"
+      ],
+      "path": "agent-skills/media/mf-media-vox-motion-graphics",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        "Original prose and scripts for this library; see the skill's THIRD-PARTY.md for optional tools and models.",
+        "https://github.com/danielgatis/rembg",
+        "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
+        "https://freesound.org/docs/api/"
+      ],
+      "preview": null,
+      "validation": "Draft. Scripts smoke-tested end to end on a public-domain test image and synthetic clips (macOS); Linux/Windows, live Freesound downloads and the depth model download are untested. Downstream results depend on the user's footage and assets."
+    },
+    {
       "name": "mf-ui-reference-catalog",
       "title": "UI recording to evidence catalog",
       "description": "Turn UI recordings into timestamped references and interaction notes.",

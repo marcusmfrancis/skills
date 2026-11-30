@@ -72,6 +72,7 @@ Install mf-ui-taste from marcusmfrancis/skills globally for my coding agent.
 | Skill | Use |
 |---|---|
 | [mf-media-image-compression](agent-skills/media/mf-media-image-compression/SKILL.md) | Image compression |
+| [mf-media-vox-motion-graphics](agent-skills/media/mf-media-vox-motion-graphics/SKILL.md) | Vox-style motion graphics |
 
 ## Agent workflows
 
